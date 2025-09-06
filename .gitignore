@@ -1,0 +1,9 @@
+/node_modules
+/dist
+.parcel-cache
+
+React element is similar to DOM element.
+React element is at is an object
+
+JSX - > javascript syntax, Not HTML in javascript
+
